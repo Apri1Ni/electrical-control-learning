@@ -24,6 +24,10 @@
 - [RT-Thread/rt-thread](https://github.com/RT-Thread/rt-thread) — 国产实时操作系统，中文文档完善
 - [lvgl/lvgl](https://github.com/lvgl/lvgl) — 嵌入式图形界面库，做设备人机界面
 
+## AI 工具与 Muse 技能
+
+- [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) — Muse 主动学习 skill：遇到不会的事先查记忆、再去 GitHub 找方法，经确认后试用并沉淀为记忆和技能。2026-12-23 已评估：纯 Markdown 无脚本、MIT 协议，但与 Muse 现有记忆/技能沉淀能力重复较多，且每步确认的流程偏慢，决定暂不安装，先收藏备查
+
 ## 复刻优先级
 
 1. miniFOC — 大二动手复刻
